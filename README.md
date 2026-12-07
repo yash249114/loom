@@ -1,4 +1,19 @@
-# ⌬ Loom — Local-First Multi-Model AI Coding Agent
+<div align="center">
+
+<img src="assets/banner.svg" alt="Loom - local-first multi-model AI coding agent" width="100%"/>
+
+[![Version](https://img.shields.io/badge/version-0.1.0--beta-f472b6)](CHANGELOG.md)
+[![Tests](https://img.shields.io/badge/Vitest-315%2F315_passing-22c55e)](tests)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](package.json)
+[![Node](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)](package.json)
+[![Ollama](https://img.shields.io/badge/Ollama-local_fallback-000000)](https://ollama.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
+
+[Website](https://loom-eight-omega.vercel.app) · [Architecture](architecture.md) · [Roadmap](roadmap.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+
+</div>
+
+# ⌬ Loom: Local-First Multi-Model AI Coding Agent
 
 Loom is a **prompt-first, local-first AI coding agent** for the terminal. Type tasks in natural language — Loom routes them to the best model, executes tools, and verifies results. Inspired by Claude Code and OpenCode, with multi-model intelligence under the hood.
 
@@ -76,15 +91,15 @@ Or just type any task — Loom handles the rest.
 
 ## Website
 
-Loom has a companion website at [loom-agent.vercel.app](https://loom-agent.vercel.app) built with Next.js 16, Tailwind CSS 4, and Framer Motion.
+Loom has a companion website at [loom-eight-omega.vercel.app](https://loom-eight-omega.vercel.app) built with Next.js 16, Tailwind CSS 4, and Framer Motion.
 
 | Page | Description |
 |---|---|
-| [/](https://loom-agent.vercel.app) | Landing page with hero, features, terminal demo |
-| [/features](https://loom-agent.vercel.app/features) | Full feature listing |
-| [/docs](https://loom-agent.vercel.app/docs) | Documentation and FAQ |
-| [/download](https://loom-agent.vercel.app/download) | Install guides for all platforms |
-| [/changelog](https://loom-agent.vercel.app/changelog) | Release notes |
+| [/](https://loom-eight-omega.vercel.app) | Landing page with hero, features, terminal demo |
+| [/features](https://loom-eight-omega.vercel.app/features) | Full feature listing |
+| [/docs](https://loom-eight-omega.vercel.app/docs) | Documentation and FAQ |
+| [/download](https://loom-eight-omega.vercel.app/download) | Install guides for all platforms |
+| [/changelog](https://loom-eight-omega.vercel.app/changelog) | Release notes |
 
 ### Website Development
 
@@ -111,7 +126,7 @@ The website deploys automatically to Vercel from the `website/` directory of the
 
 - [Installation Guide](INSTALL.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
-- [Project Roadmap](ROADMAP.md)
+- [Project Roadmap](roadmap.md)
 - [Architecture](architecture.md)
 
 ## Repository Structure
